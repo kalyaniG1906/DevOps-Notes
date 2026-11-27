@@ -1,4 +1,4 @@
-# My Technical Notes
+# My DevOps Notes
 
 Welcome to my Technical Notes Repository!
 
