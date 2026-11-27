@@ -6,15 +6,12 @@ This repository contains my learning notes and study materials related to softwa
 
 ## Topics Covered
 
-- Core Java
-- Object-Oriented Programming (OOPs)
-- SQL
-- HTML
-- CSS
-- JavaScript
 - Git & GitHub
+- Maven
+- Jenkins
+- Docker
 - Linux
-- DevOps
+
 
 ## Purpose
 
